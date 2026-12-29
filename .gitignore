@@ -1,0 +1,4 @@
+.netlify
+assets/raw/
+tools/
+*.bat
